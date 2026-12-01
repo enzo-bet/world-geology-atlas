@@ -29,7 +29,7 @@
 ["Ma'in Hot Springs",6720622,0,"Ma'in Hot Springs2.JPG","Ma'in Hot Springs",7,"Point(35.610463 31.609473)",0,"Jordan","mineral spring|hot spring|waterfall","Madaba Governorate"],
 ["Beehive Geyser",814039,0,"Beehive geyser 2.jpg","Beehive Geyser",7,"Point(-110.83 44.4626023)",0,"United States","geyser","Wyoming"],
 ["Giantess Geyser",2311916,0,"GiantessGeyser-Douglass1969.jpg","Giantess Geyser",7,"Point(-110.8290218 44.463518)",0,"United States","geyser","Teton County"],
-["Fales Hot Springs",3738632,0,"","Fales Hot Springs",7,"Point(-119.400277777 38.351111111)",0,"United States","hot spring","Mono County"],
+["Fales Hot Springs",3738632,0,"Falies Hot Springs California by Don Ramey Logan.jpg","Fales Hot Springs",7,"Point(-119.400277777 38.351111111)",0,"United States","hot spring","Mono County"],
 ["Hells of Beppu",5709027,0,"Beppu Umi-jigoku04n4272.jpg","Hells of Beppu",7,"Point(131.46888889 33.31611111)",0,"Japan","hot spring","Beppu"],
 ["Opal Pool",2009174,0,"Opal Pool YNP2 filtered noise.jpg","Opal Pool",7,"Point(-110.8387171 44.5266688)",0,"United States","hot spring","Teton County"],
 ["Cave and Basin National Historic Site",2943271,0,"Cave and Basin National Historic Site.jpg","Cave and Basin National Historic Site",7,"Point(-115.591111111 51.169444444)",0,"Canada","spa town|hot spring","Improvement District No. 09 (Banff National Park)"],
@@ -49,7 +49,7 @@
 ["Sichongxi Hot Spring",10925395,0,"四重溪溫泉簡介說明牌.jpg","Sichongxi Hot Spring",6,"Point(120.7457938 22.0952585)",0,"Taiwan","hot spring|spring","Wenquan Village|溫泉村"],
 ["Garm Chashma",4133792,0,"Garm chasma above.jpg","Gharm-Chashma",6,"Point(71.537043 37.203808)",0,"Tajikistan","geographical feature|hot spring|village","Ishkoshim District"],
 ["Zhaori Hot Spring",11092538,0,"朝日溫泉.jpg","Zhaori Hot Spring",6,"Point(121.504617 22.636802)",0,"Taiwan","hot spring","Gongguan Village|公舘村"],
-["Jhiben Hot Spring",698236,0,"","Zhiben Hot Spring",6,"Point(121.020042 22.692857)",0,"Taiwan","hot spring",""],
+["Jhiben Hot Spring",698236,0,"Jhihben Hoya Resort 20051109.jpg","Zhiben Hot Spring",6,"Point(121.020042 22.692857)",0,"Taiwan","hot spring",""],
 ["White Dome Geyser",138064,0,"White-dome-geyser.jpg","White Dome Geyser",6,"Point(-110.803 44.5393)",0,"United States","geyser","Teton County"],
 ["Anemone Geyser",2685107,0,"Anemone Geyser.jpg","Anemone Geyser",5,"Point(-110.829019 44.4627475)",0,"United States","geyser","Wyoming"],
 ["Sembawang Hot Spring Park",7449157,0,"Sembawang Hot Spring Park Entrance.jpg","Sembawang Hot Spring Park",5,"Point(103.822 1.43446)",0,"Singapore","hot spring|park","Sembawang"],
@@ -80,5 +80,5 @@
 ["Pancuran Tujuh",12502468,0,"Pancuran Tujuh, near Baturraden, Purwokerto 2015-03-23 03.jpg","Pancuran Tujuh",5,"Point(109.218 -7.30997)",0,"Indonesia","hot spring","Baturraden"],
 ["Bead Geyser",4399546,0,"Bead Geyser-Schmidt1977.jpg","Bead Geyser",5,"Point(-110.7952922 44.5432767)",0,"United States","geyser","Wyoming"],
 ["Sawmill Geyser",7428663,0,"Yellowstone sawmillgeyser.jpg","Sawmill Geyser",5,"Point(-110.8366304 44.4655086)",0,"United States","geyser","Teton County"],
-["Tai-an Hot Spring",11144931,0,"","Tai'an Hot Spring",5,"Point(120.977 24.4712)",0,"Taiwan","hot spring",""]
+["Tai-an Hot Spring",11144931,0,"Entrance to the Taian Hot Spring.jpg","Tai'an Hot Spring",5,"Point(120.977 24.4712)",0,"Taiwan","hot spring",""]
 ];

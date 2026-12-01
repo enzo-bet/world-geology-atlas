@@ -8,7 +8,7 @@
 ["Armero tragedy",2532815,1985,"Armero aftermath USGS.jpg","Armero tragedy",20,"Point(-74.905555555 4.963333333)",0,"Colombia","volcanic eruption","Nevado del Ruiz"],
 ["2021 Semeru eruption",109922209,2021,"Ratusan rumah tertimbun abu vulkanik erupsi gunung Semeru.jpg","2021 Semeru eruption",18,"Point(112.921944444 -8.107777777)",0,"Indonesia","volcanic eruption","Semeru"],
 ["youngest Toba eruption",65159662,0,"Toba Landsat satellite image.jpg","Youngest Toba eruption",17,"Point(98.883333333 2.566666666)",0,"Indonesia","volcanic eruption",""],
-["1257 Samalas eruption",2535354,1257,"","1257 Samalas eruption",16,"Point(116.40833333 -8.41)",0,"Indonesia","volcanic eruption","Rinjani|Samalas"],
+["1257 Samalas eruption",2535354,1257,"Rinjani mount.jpg","1257 Samalas eruption",16,"Point(116.40833333 -8.41)",0,"Indonesia","volcanic eruption","Rinjani|Samalas"],
 ["2018 Volcán de Fuego eruption",54802312,2018,"A Deadly Eruption Rocks Guatemala, acquired June 3, 2018.png","2018 Volcán de Fuego eruption",14,"Point(-90.8803 14.4744)",0,"Guatemala","volcanic eruption",""],
 ["2017–2018 eruptions of Mount Agung",43946258,2017,"Mount Agung, November 2017 eruption - 27 Nov 2017 02.jpg","2017–2019 eruptions of Mount Agung",14,"Point(115.506944444 -8.343055555)",0,"Indonesia","volcanic eruption",""],
 ["2020–2022 Taal Volcano eruptions",81914341,2020,"Taal Volcano - 12 January 2020.jpg","2020–2022 Taal Volcano eruptions",14,"Point(120.98611111 13.98138889)",0,"Philippines","phreatic eruption|Strombolian eruption|volcanic eruption","Taal Volcano"],
