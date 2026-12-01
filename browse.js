@@ -13,7 +13,8 @@
     cave: "Famous caves and cave systems.", canyon: "Canyons, gorges and glaciers.", geyser: "Geysers and hot springs.", crater: "Impact craters on Earth, the Moon and other worlds.",
     meteorite: "Famous meteorites and their mass.", mine: "Famous mines and what they produce.", geotime: "The eras and periods of the Earth's 4.5-billion-year history.",
     geologist: "Geologists and mineralogists. Decades are birth decades.", paleontologist: "Paleontologists who discovered fossils and dinosaurs. Decades are birth decades."
-  }; document.body.dataset.page = kind;
+  };
+  document.body.dataset.page = kind;
   document.title = T.n + " · World Geology Atlas";
   $("#bhero").style.setProperty("--c", K[2]);
   $("#bkick").textContent = K[1] + " " + K[3]; $("#btitle").textContent = T.n; $("#blead").textContent = LEADS[kind] || "";
