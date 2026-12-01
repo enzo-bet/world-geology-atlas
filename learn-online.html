@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn online · World Geology Atlas</title>
+<meta name="description" content="The best places to learn geology online: mineral and gem databases, volcano and earthquake trackers, courses, fossils, maps and video channels.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="google-adsense-account" content="ca-pub-4542412548451450">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4542412548451450" crossorigin="anonymous"></script>
+</head>
+<body data-page="online">
+<main>
+  <section class="hero">
+    <p class="kicker">Learn</p>
+    <h1>Learn <span class="grad">online</span></h1>
+    <p class="lead" id="lead">For thousands of entries, browse the <a href="browse.html?kind=mineral">minerals</a>, <a href="browse.html?kind=volcano">volcanoes</a> and <a href="browse.html?kind=earthquake">earthquakes</a>.</p>
+  </section>
+  <div class="toolbar">
+    <input id="oq" type="search" placeholder="Search a site or subject…" aria-label="Search learning sites">
+    <label class="chk"><input type="checkbox" id="free"> Only free</label>
+  </div>
+  <div class="fields" id="cats"></div>
+  <div id="out"></div>
+  <p class="muted" style="font-size:12.5px;margin-top:24px">"Free" means the main learning material can be used without paying; some sites also sell certificates or extras. This site isn't connected to any of them. Know a great site that's missing? Tell us on the <a href="contact.html">contact page</a>.</p>
+</main>
+<script src="data-index.js"></script>
+<script src="common.js"></script>
+<script src="lang.js"></script>
+<script>
+(function () {
+  "use strict";
+  const { esc } = MA, $ = s => document.querySelector(s);
+  // [name, address, what it is, free (1) or partly paid (0)]
+  const SITES = {
+    "🔮 Minerals and gems": [
+      ["Mindat", "https://www.mindat.org", "The world's biggest database of minerals and where they are found.", 1],
+      ["Webmineral", "https://webmineral.com", "Mineral data: formulas, crystal systems and hardness.", 1],
+      ["RRUFF database", "https://rruff.info", "Reference spectra and data for thousands of minerals.", 1],
+      ["GIA Gem Encyclopedia", "https://www.gia.edu/gem-encyclopedia", "The Gemological Institute of America's guide to every gem.", 1],
+      ["Smithsonian Gem and Mineral Collection", "https://naturalhistory.si.edu/research/mineral-sciences", "Home of the Hope Diamond.", 1],
+      ["Mineralogical Society of America", "https://www.minsocam.org", "Teaching resources and the mineralogy handbook.", 1]
+    ],
+    "🌋 Volcanoes and earthquakes": [
+      ["Smithsonian Global Volcanism Program", "https://volcano.si.edu", "Every volcano on Earth and its eruptions.", 1],
+      ["USGS Earthquake Hazards", "https://earthquake.usgs.gov", "Live map of earthquakes around the world.", 1],
+      ["USGS Volcano Hazards", "https://www.usgs.gov/programs/VHP", "Volcano monitoring and education.", 1],
+      ["EMSC", "https://www.emsc-csem.org", "European earthquake reports in real time.", 1],
+      ["IRIS Education", "https://www.iris.edu/hq/inclass/", "Animations and lessons about earthquakes and the Earth's interior.", 1]
+    ],
+    "🎓 Courses and lessons": [
+      ["Khan Academy: Earth science", "https://www.khanacademy.org/science/cosmology-and-astronomy/earth-history-topic", "Free lessons on Earth's history and plate tectonics.", 1],
+      ["MIT OpenCourseWare: Earth sciences", "https://ocw.mit.edu/search/?d=Earth%2C%20Atmospheric%2C%20and%20Planetary%20Sciences", "Real MIT geology courses, free.", 1],
+      ["OpenLearn: Geology", "https://www.open.edu/openlearn/nature-environment/earth-sciences", "Free short courses from The Open University.", 1],
+      ["Coursera: geology courses", "https://www.coursera.org/search?query=geology", "University geology courses; most can be audited free.", 0],
+      ["Physical Geology (open textbook)", "https://opentextbc.ca/physicalgeology2ed/", "A complete free geology textbook.", 1]
+    ],
+    "⏳ Deep time and fossils": [
+      ["International Chronostratigraphic Chart", "https://stratigraphy.org/chart", "The official geologic time scale.", 1],
+      ["Paleobiology Database", "https://paleobiodb.org", "Fossil finds from around the world.", 1],
+      ["UC Museum of Paleontology", "https://ucmp.berkeley.edu", "Explore the history of life.", 1],
+      ["Natural History Museum (London)", "https://www.nhm.ac.uk/discover.html", "Stories about dinosaurs, fossils, rocks and minerals.", 1]
+    ],
+    "🗺️ Maps and data": [
+      ["Macrostrat", "https://macrostrat.org/map", "An interactive geological map of the world.", 1],
+      ["OneGeology", "https://portal.onegeology.org", "Geological maps from countries around the world.", 1],
+      ["British Geological Survey", "https://www.bgs.ac.uk/discovering-geology/", "Discovering geology: rocks, fossils and maps.", 1],
+      ["Earth Impact Database", "https://www.passc.net/EarthImpactDatabase/", "Every confirmed impact crater on Earth.", 1],
+      ["Meteoritical Bulletin", "https://www.lpi.usra.edu/meteor/", "The official list of meteorites.", 1]
+    ],
+    "▶️ Video channels": [
+      ["Geology Hub", "https://www.youtube.com/@GeologyHub", "Volcanoes, earthquakes and geology news.", 1],
+      ["Nick Zentner", "https://www.youtube.com/@nickzentner", "A geology professor's famous lectures.", 1],
+      ["PBS Eons", "https://www.youtube.com/@eons", "The history of life on Earth.", 1],
+      ["Crash Course", "https://www.youtube.com/@crashcourse", "Fast video courses, including geography and Earth science.", 1]
+    ]
+  };  const total = Object.values(SITES).reduce((s, L) => s + L.length, 0);
+  $("#lead").insertAdjacentHTML("afterbegin", `${total} of the best places to learn on the internet, picked by subject. Most are free. `);
+  let cat = "";
+  $("#cats").innerHTML = `<button type="button" data-c="" class="on">Everything</button>` + Object.keys(SITES).map(c => `<button type="button" data-c="${esc(c)}">${esc(c)} <small>${SITES[c].length}</small></button>`).join("");
+  const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
+  function render() {
+    const q = $("#oq").value.trim().toLowerCase(), free = $("#free").checked;
+    $("#out").innerHTML = Object.entries(SITES).filter(([c]) => !cat || c === cat).map(([c, L]) => {
+      const M = L.filter(s => (!free || s[3]) && (!q || (s[0] + " " + s[2] + " " + c).toLowerCase().includes(q)));
+      return M.length ? `<div class="ysec"><h2>${esc(c)}</h2></div><div class="osites">${M.map(s => `<a class="osite" href="${s[1]}" target="_blank" rel="noopener">
+        <img src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(host(s[1]))}&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">
+        <div><b>${esc(s[0])}</b><p>${esc(s[2])}</p><small>${esc(host(s[1]))} · ${s[3] ? "Free" : "Free and paid"}</small></div></a>`).join("")}</div>` : "";
+    }).join("") || `<p class="muted">Nothing matches.</p>`;
+  }
+  $("#oq").addEventListener("input", render); $("#free").addEventListener("change", render);
+  $("#cats").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; cat = b.dataset.c; document.querySelectorAll("#cats button").forEach(x => x.classList.toggle("on", x === b)); render(); });
+  render();
+})();
+</script>
+<script src="chat.js" data-site="World Geology Atlas" defer></script>
+<script src="atlas-links.js" data-site="geo" defer></script>
+</body>
+</html>

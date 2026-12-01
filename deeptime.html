@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep time · World Geology Atlas</title>
+<meta name="description" content="The 4.5-billion-year history of the Earth on one interactive bar: eons, eras and periods from the Hadean to the Quaternary, with the key events of life and geology.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="google-adsense-account" content="ca-pub-4542412548451450">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4542412548451450" crossorigin="anonymous"></script>
+</head>
+<body data-page="deeptime">
+<main>
+  <section class="hero">
+    <p class="kicker">Interactive</p>
+    <h1>Deep <span class="grad">time</span></h1>
+    <p class="lead">The whole history of the Earth, 4.5 billion years, on one bar. Click any eon, era or period to learn about it. Switch to "Last 540 million years" to zoom in on the age of animals, plants and dinosaurs.</p>
+  </section>
+  <div class="toolbar"><div class="seg" id="dscale"><button type="button" data-s="all" class="on">All 4.5 billion years</button><button type="button" data-s="phan">Last 540 million years</button></div></div>
+  <div class="dt" id="dt"></div>
+  <div class="dt-panel" id="dtp"><p class="muted">Click a part of the bar to see what was happening.</p></div>
+  <p class="muted" style="font-size:12.5px;margin-top:16px">Dates in millions of years ago (Ma), after the International Commission on Stratigraphy's chart; colours are the official ones. Explanations from Wikipedia.</p>
+</main>
+<script src="data-index.js"></script>
+<script src="common.js"></script>
+<script src="lang.js"></script>
+<script>
+(function () {
+  "use strict";
+  const { esc } = MA, $ = s => document.querySelector(s);
+  // [name, start Ma, end Ma, colour, Wikipedia title]
+  const EON = [["Hadean", 4567, 4031, "#AE027E"], ["Archean", 4031, 2500, "#F0047F"], ["Proterozoic", 2500, 538.8, "#F73563"], ["Phanerozoic", 538.8, 0, "#9AD9DD"]];
+  const ERA = [["Eoarchean", 4031, 3600, "#DA037F"], ["Paleoarchean", 3600, 3200, "#F444A9"], ["Mesoarchean", 3200, 2800, "#F768A9"], ["Neoarchean", 2800, 2500, "#F99BC1"],
+    ["Paleoproterozoic", 2500, 1600, "#F74370"], ["Mesoproterozoic", 1600, 1000, "#FDB462"], ["Neoproterozoic", 1000, 538.8, "#FEB342"],
+    ["Paleozoic", 538.8, 251.9, "#99C08D"], ["Mesozoic", 251.9, 66, "#67C5CA"], ["Cenozoic", 66, 0, "#F2F91D"]];
+  const PER = [["Cambrian", 538.8, 485.4, "#7FA056"], ["Ordovician", 485.4, 443.8, "#009270"], ["Silurian", 443.8, 419.2, "#B3E1B6"], ["Devonian", 419.2, 358.9, "#CB8C37"],
+    ["Carboniferous", 358.9, 298.9, "#67A599"], ["Permian", 298.9, 251.9, "#F04028"], ["Triassic", 251.9, 201.4, "#812B92"], ["Jurassic", 201.4, 143.1, "#34B2C9"],
+    ["Cretaceous", 143.1, 66, "#7FC64E"], ["Paleogene", 66, 23.03, "#FD9A52"], ["Neogene", 23.03, 2.58, "#FFE619"], ["Quaternary", 2.58, 0, "#F9F97F"]];
+  const EVT = [[4540, "🌍 Earth forms"], [4400, "💎 Oldest known mineral (a zircon)"], [3700, "🦠 First signs of life"], [2400, "🫧 Great Oxidation: oxygen fills the air"], [720, "❄️ Snowball Earth"],
+    [538.8, "🐚 Cambrian explosion of animal life"], [470, "🌱 Plants reach land"], [375, "🐟 Fish walk onto land"], [252, "💀 Great Dying: the biggest mass extinction"], [230, "🦕 First dinosaurs"],
+    [150, "🐦 First birds"], [66, "☄️ Asteroid impact ends the dinosaurs"], [6, "🐒 Human and chimpanzee lines split"], [0.3, "🧍 Homo sapiens appears"]];
+  let mode = "all";
+  const fmt = m => m >= 1000 ? (m / 1000).toFixed(m % 1000 ? 2 : 1).replace(/\.?0+$/, "") + " billion years ago" : m >= 1 ? (+m.toFixed(1)) + " million years ago" : Math.round(m * 1000) + " thousand years ago";
+  function draw() {
+    const top = mode === "all" ? 4567 : 538.8, x = m => (1 - m / top) * 100;
+    const row = (L, cls) => `<div class="dt-row ${cls}">${L.filter(u => u[2] < top).map(u => { const a = Math.min(u[1], top), l = x(a), w = x(u[2]) - l; return `<button type="button" class="dt-u" data-n="${u[0]}" data-a="${u[1]}" data-b="${u[2]}" style="left:${l}%;width:${w}%;background:${u[3]}" title="${u[0]}: ${fmt(u[1])} to ${u[2] ? fmt(u[2]) : "today"}">${w > 6 ? u[0] : w > 2.5 ? u[0].slice(0, 3) : ""}</button>`; }).join("")}</div>`;
+    const ticks = (mode === "all" ? [4500, 4000, 3500, 3000, 2500, 2000, 1500, 1000, 500, 0] : [500, 400, 300, 200, 100, 0]).map(m => `<span style="left:${x(m)}%">${m ? m + " Ma" : "Today"}</span>`).join("");
+    const ev = EVT.filter(e => e[0] <= top).map((e, i) => `<div class="dt-ev ${i % 2 ? "lo" : ""}${x(e[0]) > 72 ? " r" : ""}" style="left:${x(e[0])}%" title="${esc(e[1])}, ${fmt(e[0])}"><i></i><span>${e[1]}</span></div>`).join("");
+    $("#dt").innerHTML = `<div class="dt-lbl">Eons</div>${row(EON, "eon")}<div class="dt-lbl">Eras</div>${row(ERA, "era")}<div class="dt-lbl">Periods</div>${row(PER, "per")}<div class="dt-ticks">${ticks}</div><div class="dt-evs">${ev}</div>`;
+  }
+  $("#dt").addEventListener("click", e => {
+    const b = e.target.closest(".dt-u"); if (!b) return; document.querySelectorAll(".dt-u").forEach(u => u.classList.toggle("on", u === b));
+    const n = b.dataset.n, a = +b.dataset.a, z = +b.dataset.b, inside = EVT.filter(v => v[0] <= a && v[0] >= z);
+    $("#dtp").innerHTML = `<h2 style="border-left:6px solid ${b.style.background};padding-left:12px">${esc(n)}</h2><p class="muted">${fmt(a)} to ${z ? fmt(z) : "today"} · lasted ${(a - z) >= 1 ? Math.round(a - z).toLocaleString("en") + " million years" : Math.round((a - z) * 1000) + " thousand years"}</p><p id="dtx">Loading a short explanation…</p>${inside.length ? `<ul>${inside.map(v => `<li>${esc(v[1])}, ${fmt(v[0])}</li>`).join("")}</ul>` : ""}<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(n)}" target="_blank" rel="noopener">Read the full article →</a>`;
+    fetch("https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(n)).then(r => r.ok ? r.json() : null).catch(() => null).then(s => { const el = $("#dtx"); if (el) el.textContent = s && s.extract ? s.extract : ""; });
+    if (window.innerWidth < 900) $("#dtp").scrollIntoView({ behavior: "smooth" });
+  });
+  $("#dscale").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; mode = b.dataset.s; document.querySelectorAll("#dscale button").forEach(x => x.classList.toggle("on", x === b)); draw(); });
+  draw();
+})();
+</script>
+<script src="chat.js" data-site="World Geology Atlas" defer></script>
+<script src="atlas-links.js" data-site="geo" defer></script>
+</body>
+</html>
