@@ -1,0 +1,22 @@
+Heat Shield Rock is a basketball-sized iron-nickel meteorite found on the Meridiani Planum plain of Mars by the Mars rover Opportunity in January 2005.
+Informally referred to as "Heat Shield Rock" by the Opportunity research team, the meteorite was formally named Meridiani Planum meteorite by the Meteoritical Society in October 2005 (meteorites are always named after the place where they were found).
+
+
+== Discovery ==
+Opportunity encountered the meteorite entirely by chance, in the vicinity of its own discarded heat shield (hence the name).  Opportunity had been sent to examine the heat shield after exiting the crater Endurance. This was the first meteorite found on another planet and the third found on another Solar System body – two others, the millimeter-sized Bench Crater and Hadley Rille meteorites, were found on the Moon.
+
+
+=== Analysis ===
+The rock was initially identified as unusual in that it showed, from the analysis with the Mini-TES spectrometer, an infrared spectrum that appeared unusually similar to a reflection of the sky.  In-situ measurements of its composition were then made using the APXS, showing the composition to be 93% Iron, 7% nickel, with trace amounts of germanium (~300 ppm) and gallium (<100 ppm). Mössbauer spectra show the iron to be primarily in metallic form, confirming its identity as an iron-nickel meteorite, composed of kamacite with 5–7% nickel.    This is essentially identical to the composition of a typical IAB iron meteorite found on Earth.  The surface of the rock shows the regmaglypts, or pits formed by the ablation of a meteorite during passage through the atmosphere, characteristic of meteorites. The largest dimension of the rock is nearing 31 cm.
+No attempt was made to drill into the meteorite using the Rock Abrasion Tool (RAT), because testing on iron meteorites on Earth showed that the rover's drilling tools would be abraded and damaged.  The RAT was designed to drill into ordinary rock, not into iron-nickel alloy. Meridiani Planum, the part of Mars where this meteorite was found, is suspected to have once been covered by a layer of material with a thickness of as much as 1 kilometre (0.62 mi) which has been subsequently eroded. However no evidence suggests when it impacted. To survive impact largely undeformed it must have impacted at less than ~1.5 km/s, which sets boundaries on its entry dynamics and Mars' atmosphere at the time it impacted. In any case, the meteorite did not show much sign of rust.  In the absence of detailed knowledge of the Mars environment, it is not possible to conclude whether it fell recently or not.
+
+
+== Other nickel-iron meteorites found on Mars ==
+Following the identification of Heat Shield Rock as a meteorite, five similar iron meteorites were discovered by Opportunity (informally named "Block Island", "Ireland" "Mackinac Island", "Oileán Ruaidh" and "Shelter island").  Two nickel-iron meteorites were identified by the Spirit rover (informally named "Allan Hills" and "Zhong Shan"). One nickel-iron meteorite has been identified by the Curiosity rover, tagged "Lebanon."  In addition, several candidate stony meteorites have also been identified on Mars.
+
+
+== Terminology ==
+The term "Martian meteorite" usually refers to something entirely different: meteorites on Earth which are believed to have originated from Mars, a famous example being ALH84001.
+
+
+== Gallery ==

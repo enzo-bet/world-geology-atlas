@@ -1,0 +1,55 @@
+The Rio do Rasto Formation is a Middle Permian sedimentary geological formation in the South Region of Brazil, known for its fossil content. The official name is Rio do Rasto, although in some publications it appears as Rio do Rastro.
+This geologic unit, interpreted as an ancient progradational lacustrine-fluvial system, is notable for preserving a highly diversified sample of the Permian paleobiota in western Gondwana, consisting of plants, freshwater fishes, temnospondyl amphibians, as well as various groups of synapsids and reptiles. Some of the animals discovered in the formation include the temnospondyl Parapytanga and the synapsids Tiarajudens and Pampaphoneus. Chrono- and biostratigraphical work indicate that the formation was deposited between the Wordian and the Wuchiapingian, from about 266 to 254 million years ago. As such, the unit is coorelate with the Abrahamskraal Formation of South Africa.
+
+
+== Description ==
+
+
+=== Geology ===
+The Rio do Rasto Formation is found mainly in the Brazilian states of Santa Catarina, Paraná, and Rio Grande do Sul. It was formed during the Middle Permian,  spanning from the Wordian to Wuchiapingian stages, and is divided into two members: the lower Serrinha Member and the upper Morro Pelado Member. However, according to some authors there is a lack of a clear division between the members, and some localities, such as the Barro Alto locality, are of ambiguous stratigraphic position. The deposits of the formation are mainly continental, having lacustrine, fluvial and aeolian facies.
+Although there have been many interpretations of the Serrinha Member, most agree on it being a shallow lacustrine environment. Hypotheses about the member's formation range from deposits in lacustrine and deltaic environments with large lakes influenced by storm waves to it being a deposit of shallow lakes occasionally influenced by fluvial incursions and storm waves. The member is 150–250 metres (490–820 ft) thick and it is composed chiefly of mudstone and fine-grained sandstone.
+The Morro Pelado Member was deposited in smaller lakes, alluvial plains, fluvial meanders, delta systems and temporary bodies of water. The rock deposits of Morro Pelado were covered by aeolian stones, such as the dunes of the Pirambóia Formation. It is 250–300 metres (820–980 ft) thick and mainly composed of fine to medium-grained reddish sandstones, usually stratified, with fossils being found on its pelitic intercalations. Tetrapod fossils only occur in this member. The transition between the two Members occurs in the center-east portion of the Paraná Basin.
+
+
+=== Age ===
+
+Estimating the age of the Rio do Rasto formation has long relied solely on the basis of biostratigraphic correlations. Since 2018, radiometric dating has made it possible to specify the age of part of the formation. Based on conchostracan and bivalve faunas, Holz and colleagues have suggested that the sedimentary succession of this formation extended from the Wordian (middle Guadalupian) to the Wuchiapingian (base of the Lopingian). Among the tetrapods, the presence of dinocephalians in Fagundes and Boqueirão sites (State of Rio Grande do Sul) as well as in the region of Serra do Cadeado (State of Paraná) indicates a Guadalupian age for these localities, given that this synapsid group is restricted to this age in the rest of the world. In the Fagundes farm site, dinocephalians coexist with the pareiasaur Provelosaurus. The latter is present in the Aceguà area about 2 m above a 30 cm thick layer of bentonite radiometrically dated at 266 ± 5.4 million years. The broad error margin of this radiometric dating places the Brazilian dinocephalian sites in the Lower Roadian – Middle Capitanian time interval, confirming the Guadalupian age of this part of the Morro Pelado Member. The other tetrapods of the Morro Pelado Member in Rio Grande do Sul suggest an age not exceeding Wordian: Tapinocephalids are only known from Wordian and Capitanian rocks, the basal anomodont Tiarajudens is closely related to the South African genus Anomocephalus of the Tapinocephalus Assemblage Zone whose age extends from the late Wordian to the late Capitanian, and the temnospondyl Konzhukovia, present at the Boqueirão farm site in São Gabriel, is also known in eastern European Russia in strata limited to the Wordian-Capitanian interval. The probable Wordian age of the Morro Pelado Member is also reinforced by a radiometric age of the Serrinha Member (lower part of the Rio do Rasto formation) obtained from a volcanic ash layer which gave an age of 270.61 + 1.76/− 3.27 Ma corresponding to the Roadian (early Guadalupian).
+
+
+=== Palaeoenvironment and palaeoecology ===
+According to most authors, the rock deposits of the Serrinha and Morro Pelado Members, as well as the abundant conchostracan fossils, indicate a freshwater environment, with Serrinha being composed of shallow lakes, occasionally influenced by storms, and Morro Pelado being composed of small lakes, alluvial plains, meanders and temporary bodies of water, which were later covered up by dunes. The increased occurrence of aeolian sandstones in Morro Pelado indicate a drier climate with greater aridity. In at least one locality, the Barro Alto outcrop, there is evidence of seasonal variation of the water level and vegetation fires during periods of drought, as shown by layers of charchoalified wood fragments. Rhizoliths, root marks, are also evidence of such variation, suggesting sub-aerial exposure of the water bodies margins. Plant fossils of the Rio do Rasto Formation and neighboring Permian formations have revealed a flora composed of plants like glossopterids, sphenophytes and pteridophytes. Leaves of lycophytes and silicified fragments of wood are also found as microfossils. The fauna is composed of invertebrates (e.g.: bivalves, gastropods and conchostracans) and vertebrates (e.g.: fishes and a variety of tetrapods). The rich biodiversity fishes of the formation include hybodontiforms and sphenacanthids, such as Xenacanthus and Sphenacanthus respectively, lungfishes, coelacanthids, palaeonisciforms, as well as dental material with affinities to the Phylodontidae and Platysomidae families of fishes. Tetrapods are only found in the upper Morro Pelado Member, and are represented by terrestrial herbivores like the dicynodonts Endothiodon and Rastodon, the pareiasaur Provelosaurus, a tapinocephalid and the saber-toothed Tiarajudens. Therapsid predators such as Pampaphoneus were also present, as well as other unidentified remains of anteosaurs and a titanosuchids. Temnospondyls such as Australerpeton, Bageherpeton and Rastosuchus lived in the abundant bodies of water, filling the niche of aquatic predators much like the modern day crocodiles. A fragmentary humerus represents the only known archosauromorph from the formation.
+Coprolite remains have also been found, some of which likely belong to the palaeonisciform and elasmobranch fish. Some of the coprolites contained pieces of bones and scales, demonstrating clear evidence of predation. Some of the scales preserved peg-and-socket structures, associated with palaeonisciform fish. In at least one coprolite it was possible to recognise a fish jaw with teeth.
+Stromatolites have also been found in the formation, interpreted as having developed in shallow, warm waters and in habitats inhospitable to competitors.
+
+
+== Fossil content ==
+
+
+=== Flora ===
+
+
+=== Invertebrates ===
+
+
+==== Bivalves ====
+
+
+==== Conchostraca ====
+
+
+==== Gastropods ====
+
+
+=== Vertebrates ===
+
+
+==== Fish ====
+
+
+==== Amphibians ====
+
+
+==== Reptiles ====
+
+
+==== Synapsids ====

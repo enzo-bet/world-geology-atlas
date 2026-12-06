@@ -1,0 +1,42 @@
+Satsurblia Cave (Georgian: საწურბლიას მღვიმე [s̪ät͡sʼuɾbɫiäs̪ mɣʷime̞]) is a karst cave, archaeological site, and natural monument near Kumistavi in Tsqaltubo Municipality, western Georgia. Excavations have identified three broad Upper Paleolithic phases, dated to approximately 32,200–31,500, 25,500–24,400, and 17,900–16,200 calibrated years before present (cal BP). The deposits contain living surfaces, hearths, chipped-stone and bone artifacts, personal ornaments, animal remains, pollen, and microscopic plant fibers.
+Upper Paleolithic human remains from the cave include a deciduous tooth and an incomplete mandible attributed to modern humans. Two separate genetic records are also known from Satsurblia. A directly dated temporal bone from approximately 13,400–13,100 cal BP yielded one of the genomes used to define the Caucasus hunter-gatherer (CHG) genetic group. Approximately 25,000-year-old sediment yielded an environmental human genome later grouped with Caucasus UP.
+
+
+== Geography and cave morphology ==
+The cave lies near the village of Kumistavi, on the left bank of the Semi River in the Tsqaltubo karst massif, at approximately 270 m (890 ft) above sea level. It formed in massive gray, fine-grained limestone of Lower Cretaceous age. 
+The cave is a descending, sack-shaped cavity. Its oval entrance faces northeast and opens at the bottom of an asymmetrical funnel. It is approximately 125 to 130 m (410 to 427 ft) long, with a floor area of about 1,950 m2 (21,000 sq ft) and a volume of 8,100 m3 (290,000 cu ft). The floor slopes by 12–15 degrees; near the entrance, the passage is about 6 m (20 ft) wide and descends in steps 1 to 1.5 m (3.3 to 4.9 ft) high. Approximately 125 m (410 ft) from the entrance, a 5 m (16 ft)-long level platform leads into a chamber measuring about 30 by 25 m (98 by 82 ft).
+The cave contains stalactites, stalagmites, travertine, and large gours. Boulders and layers of lake-deposited and infilling clay form the principal clastic deposits. Large dry gours on the floor are remnants of natural barriers that retained pools of water.
+
+
+== Research history ==
+Georgian archaeologist Aleksandre Kalandadze discovered the Satsurblia Cave site in 1975 and conducted excavations in 1976 and from 1985 to 1988. Karlo Kalandadze continued work from 1989 to 1992, followed by Tengiz Meshveliani from 2008 to 2010. Excavations led by Meshveliani and Ron Pinhasi were conducted from 2011 to 2017 as part of a multidisciplinary study of the regional Upper Paleolithic.
+The Meshveliani–Pinhasi excavations opened two areas: Area A near the northwestern entrance and Area B farther inside the cave, beside the trench excavated in the early 1990s. Both contain Pleistocene Upper Paleolithic deposits overlain or cut by Holocene features. Eneolithic remains occur in both areas, and the upper deposits contain Classical and medieval pottery. The cave also served as a refuge during the Middle Ages.
+
+
+== Stratigraphy and chronology ==
+The Upper Paleolithic sequence comprises three broad phases. The earliest, preserved in Area B, dates to approximately 32,200–31,500 cal BP. Pre-Last Glacial Maximum (LGM) deposits in Areas A and B date to approximately 25,500–24,400 cal BP, while the latest phase in Area A dates to approximately 17,900–16,200 cal BP. Holocene activity disturbed parts of the upper Pleistocene deposits, particularly where an Eneolithic pit cut into the sequence in Area B.
+The absence of dated occupations between the pre- and post-Last Glacial Maximum phases at Satsurblia and nearby Dzudzuana is interpreted in modern archaeology as an occupation hiatus in western Georgia between approximately 24,400 and 17,900 cal BP.
+
+
+== Archaeological record ==
+
+
+=== Stone and bone industries ===
+
+Stone production was dominated by blades and bladelets, particularly retouched and backed bladelets. Backed forms became more frequent in later deposits; endscrapers, burins, rare Gravette and microgravette points, and carinated cores also occur.
+Post-LGM assemblages also include rectangles and other truncated bladelets. Their classification as eastern Epigravettian remains disputed. Worked bone includes points, awls, needles, polished fragments, and an incised object. Small pieces of yellow, red, and brown ochre occurred throughout the Upper Paleolithic layers.
+
+
+=== Personal ornaments and plant remains ===
+Pre-LGM deposits yielded pendants made from animal teeth, bone, and possibly antler. Wear and breakage around their perforations indicate that they were suspended or attached to clothing; some bear ochre, and two red-deer tooth pendants are notched. Post-LGM deposits yielded flax fibers, some described as blue or pink, together with phytoliths, grass pollen, and starch grains.
+
+
+== Subsistence and environment ==
+Wild boar and red deer dominate the identified large-animal remains, accompanied by Caucasian tur, aurochs or steppe bison, and roe deer. Long bones were broken for marrow, and cut marks record successive stages of butchery. The remains of newborn wild boar indicate that at least some hunting took place in late spring or early summer.
+Small-mammal, pollen, and charcoal evidence records changing local conditions. Woodland was more extensive during the post-LGM occupations than during the pre-LGM phase, although cold and dry conditions are represented in parts of both sequences. Charcoal from the post-LGM living surfaces includes pine, birch, and hazel, with willow and oak also present. Some concentrations were identified as fuel remains, while others were attributed to material displaced during hearth cleaning.
+
+
+== Human remains and genetics ==
+Upper Paleolithic deposits in Area B yielded a deciduous incisor and an incomplete hemi-mandible from a child or children aged approximately 6 to 7 years. Morphological and morphometric analyses attributed both remains to modern humans; because they came from the same layer and have the same age estimate, they may represent one individual.
+A human temporal bone dated to 13,380–13,132 cal BP yielded a genome closely related to that of a later individual from Kotias Klde. The two were assigned to the Caucasus hunter-gatherer genetic group (CHG); the Satsurblia individual carried mitochondrial haplogroup K3 and Y-chromosome haplogroup J.
+Human environmental DNA was also recovered from sediment in layer B/III, dated to approximately 25,400–24,500 cal BP. The sample also contained wolf and bison DNA. The human DNA belonged to mitochondrial haplogroup N and clustered genetically with the pre-LGM Dzudzuana2 genome. It is grouped with pre-LGM data from Dzudzuana and Kotias Klde as Caucasus_UP, separately from the later CHG population.

@@ -1,0 +1,60 @@
+Lunar craters are impact craters on Earth's Moon. The Moon's surface has many craters, all of which were formed by impacts. The International Astronomical Union currently recognizes 9,137 craters, of which 1,675 have been dated.
+
+
+== History ==
+The word crater was adopted from the Greek word for "vessel" (Κρατήρ, a Greek vessel used to mix wine and water). Galileo built his first telescope in late 1609, and turned it to the Moon for the first time on November 30, 1609. He discovered that, contrary to general opinion at that time, the Moon was not a perfect sphere, but had both mountains and cup-like depressions. These were named craters by Johann Hieronymus Schröter (1791), extending its previous use with volcanoes.
+Robert Hooke in Micrographia (1665) proposed two hypotheses for lunar crater formation: one, that the craters were caused by projectile bombardment from space, the other, that they were 
+the products of subterranean lunar volcanism.
+Scientific opinion as to the origin of craters swung back and forth over the ensuing centuries. The competing theories were:
+
+volcanic eruptions blasting holes in the Moon
+meteoric impact
+a theory known as the Welteislehre developed in Germany between the two world wars which suggested glacial motion creating the craters.
+Grove Karl Gilbert suggested in 1893 that the Moon's craters were formed by large asteroid impacts.  Ralph Baldwin in 1949 wrote that the Moon's craters were mostly of impact origin. Around 1960, Gene Shoemaker revived the idea. According to David H. Levy, Shoemaker "saw the craters on the Moon as logical impact sites that were formed not gradually, in eons, but explosively, in seconds."
+
+Evidence collected during the Apollo Project and from uncrewed spacecraft of the same period proved conclusively that meteoric impact, or impact by asteroids for larger craters, was the origin of almost all lunar craters, and by implication, most craters on other bodies as well.
+The formation of new craters is studied in the lunar impact monitoring program at NASA. The biggest recorded crater was caused by an impact recorded on March 17, 2013. Visible to the naked eye, the impact is believed to be from an approximately 40 kg (88 lb) meteoroid striking the surface at a speed of 90,000 km/h (56,000 mph; 16 mi/s).
+In March 2018, the discovery of around 7,000 formerly unidentified lunar craters via convolutional neural network developed at the University of Toronto Scarborough, Canada was announced. A similar study in December 2020 identified around 109,000 new craters using a deep neural network.
+
+
+== Characteristics ==
+Because of the Moon's lack of water, atmosphere, and tectonic plates, there is little erosion, and craters are found that exceed two billion years in age. The age of large craters is determined by the number of smaller craters contained within it, older craters generally accumulating more small, contained craters.
+
+The smallest craters found have been microscopic in size, found in rocks returned to Earth from the Moon. The largest crater called such is about 290 km (180 mi) across in diameter, located near the lunar south pole. However, it is believed that many of the lunar maria were formed by giant impacts, with the resulting depression filled by upwelling lava.
+Craters typically will have some or all of the following features:
+
+a surrounding area with materials splashed out of the ground when the crater was formed; this is typically lighter in shade than older materials due to exposure to solar radiation for a lesser time
+raised rim, consisting of materials ejected but landing very close by
+crater wall, the downward-sloping portion of the crater
+crater floor, a more or less smooth, flat area, which as it ages accumulates small craters of its own
+central peak, found only in some craters with a diameter exceeding 26 km (16 mi); this is generally a splash effect caused by the kinetic energy of the impacting object being turned to heat and melting some lunar material.
+
+
+== Statistics ==
+There are at least 1.3 million craters larger than 1 km (0.62 mi) in diameter; of these, 83,000 are greater than 5 km (3 mi) in diameter, and 6,972 are greater than 20 km (12 mi) in diameter. Smaller craters than this are being regularly formed, with a recent NELIOTA survey covering 283.5 hours of observation time discovering that at least 192 new craters of a size of 1.5 to 3 meters (4.9 to 9.8 ft) were created during the observation period.
+
+
+== Lunar crater categorization ==
+In 1978, Chuck Wood and Leif Andersson of the Lunar & Planetary Lab devised a system of categorization of lunar impact craters.
+They sampled craters that were relatively unmodified by subsequent impacts, then grouped the results into five broad categories. These successfully accounted for about 99% of all lunar impact craters.
+The LPC Crater Types were as follows:
+
+ALC — small, cup-shaped craters with a diameter of about 10 km (6 mi) or less, and no central floor. The archetype for this category is Albategnius C.
+BIO — similar to an ALC, but with small, flat floors. Typical diameter is about 15 km (9 mi). The lunar crater archetype is Biot.
+SOS — the interior floor is wide and flat, with no central peak. The inner walls are not terraced. The diameter is normally in the range of 15–25 km (9.3–16 mi). The archetype is Sosigenes.
+TRI — these complex craters are large enough so that their inner walls have slumped to the floor. They can range in size from 15–50 km (9.3–31 mi) in diameter. The archetype crater is Triesnecker.
+TYC — these are larger than 50 km, with terraced inner walls and relatively flat floors. They frequently have large central peak formations. Tycho is the archetype for this class.
+Beyond a couple of hundred kilometers in diameter, the central peak of the TYC class disappear and they are classed as basins. Large craters, similar in size to maria, but without (or with a small amount of) dark lava filling, are sometimes called thalassoids.
+Beginning in 2009 Nadine G. Barlow of Northern Arizona University, the U.S. began to convert the Wood and Andersson lunar impact-crater database into digital format. Barlow is also creating a new lunar impact crater database similar to Wood and Andersson's, except hers will include all impact craters greater than or equal to five kilometers in diameter and is based on the Clementine spacecraft's images of the lunar surface.
+The Moon Zoo project within the Zooniverse program aimed to use citizen scientists to map the size and shape of as many craters as possible using data from the NASA Lunar Reconnaissance Orbiter. However, it has since been retired.
+
+
+== Names ==
+Craters constitute 95% of all named lunar features. Usually they are named after deceased scientists and other explorers. This tradition comes from Giovanni Battista Riccioli, who started it in 1651. Since 1919, assignment of these names is regulated by the International Astronomical Union.
+Small craters of special interest (for example, visited by lunar missions) receive human first names (Robert, José, Louise etc.). One of the biggest lunar craters, Apollo, is named after Apollo missions. Many smaller craters inside and near it bear the names of deceased American astronauts, and many craters inside and near Mare Moscoviense bear the names of deceased Soviet cosmonauts. Besides this, in 1970 twelve craters were named after twelve living astronauts (6 Soviet and 6 American).
+The majority of named lunar craters are satellite craters: their names consist of the name of a nearby named crater and a capital letter (for example, Copernicus A, Copernicus B, Copernicus C and so on).
+Lunar crater chains are usually named after a nearby crater. Their Latin names contain the word Catena ("chain"). For example, Catena Davy is situated near the crater Davy.
+
+
+== Locations of major near side craters ==
+The red marker on these images illustrates the location of the named crater feature on the near side of the Moon.
