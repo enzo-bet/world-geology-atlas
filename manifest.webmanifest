@@ -1,0 +1,19 @@
+{
+  "name": "World Geology Atlas",
+  "short_name": "Geology Atlas",
+  "description": "A free guide to gems, minerals and rocks, volcanoes, earthquakes, caves, meteorites and impact craters, deep time and geologists, with a world map, a hardness scale and quizzes.",
+  "id": "/",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0e0d16",
+  "theme_color": "#0e0d16",
+  "categories": ["education", "books", "reference"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
